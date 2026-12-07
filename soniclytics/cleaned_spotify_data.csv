@@ -1,0 +1,501 @@
+Track_ID,Track_Name,Artist,Album,Genre,Popularity,Duration_ms,Danceability,Energy,Valence,Tempo,Mood,Release_Year,Streams_Millions,Duration_Minutes
+TRK0001,Golden Hour 1,Ed Sheeran,Album 65,Electronic,88,287861,0.72,0.86,0.08,176.1,Melancholic,2024,680.32,4.8
+TRK0002,Dancing Alone 2,Post Malone,Album 59,Rock,6,143959,0.95,0.52,0.69,143.2,Energetic,2011,339.32,2.4
+TRK0003,Neon Nights 3,Shawn Mendes,Album 45,Hip-Hop,40,300758,0.49,0.95,0.93,94.3,Melancholic,2022,809.29,5.01
+TRK0004,Wild Dreams 4,Maroon 5,Album 71,Rock,46,145776,0.53,0.7,0.82,164.4,Energetic,2018,229.0,2.43
+TRK0005,Wild Dreams 5,Imagine Dragons,Album 11,Electronic,80,132206,0.83,0.25,0.31,71.8,Chill,2022,511.52,2.2
+TRK0006,Lost Again 6,Adele,Album 74,Hip-Hop,13,147678,0.59,0.89,0.1,168.4,Happy,2017,175.01,2.46
+TRK0007,Golden Hour 7,Bruno Mars,Album 69,Latin,43,230360,0.77,0.56,0.92,142.6,Romantic,2012,470.59,3.84
+TRK0008,Stay With Me 8,Ariana Grande,Album 41,R&B,15,268697,0.56,0.27,0.92,75.5,Romantic,2022,144.93,4.48
+TRK0009,Falling Stars 9,Imagine Dragons,Album 59,Dance,79,217758,0.37,0.28,0.55,71.1,Melancholic,2020,153.58,3.63
+TRK0010,Golden Hour 10,Ariana Grande,Album 42,Indie,63,149272,0.78,0.73,0.65,165.1,Romantic,2017,581.65,2.49
+TRK0011,Ocean Eyes 11,Shawn Mendes,Album 22,Rock,50,167800,0.3,0.19,0.48,101.0,Happy,2016,250.67,2.8
+TRK0012,Blue Skies 12,SZA,Album 64,Hip-Hop,39,324572,0.35,0.39,0.44,184.5,Energetic,2015,163.83,5.41
+TRK0013,Dancing Alone 13,Olivia Rodrigo,Album 20,Indie,15,351030,0.69,0.27,0.16,166.7,Romantic,2018,883.29,5.85
+TRK0014,Dancing Alone 14,Olivia Rodrigo,Album 26,Rock,93,301025,0.78,0.52,0.14,157.7,Energetic,2014,40.95,5.02
+TRK0015,Stay With Me 15,Shawn Mendes,Album 42,Hip-Hop,65,144819,0.9,0.5,0.27,99.0,Energetic,2014,536.93,2.41
+TRK0016,Dancing Alone 16,Ed Sheeran,Album 67,Latin,32,316754,0.41,0.59,0.83,159.3,Melancholic,2014,520.9,5.28
+TRK0017,Ocean Eyes 17,Maroon 5,Album 31,R&B,41,286078,0.29,0.38,0.19,192.7,Romantic,2010,238.15,4.77
+TRK0018,Golden Hour 18,Taylor Swift,Album 40,Pop,73,246255,0.95,0.18,0.26,72.8,Romantic,2025,430.19,4.1
+TRK0019,Lost Again 19,Adele,Album 4,R&B,72,154377,0.32,0.67,0.56,105.7,Energetic,2014,83.44,2.57
+TRK0020,Wild Dreams 20,Justin Bieber,Album 10,R&B,46,359203,0.35,0.46,0.25,92.9,Chill,2012,685.23,5.99
+TRK0021,Ocean Eyes 21,Billie Eilish,Album 5,Dance,30,226225,0.43,0.7,0.2,115.1,Energetic,2012,210.69,3.77
+TRK0022,Afterglow 22,Ed Sheeran,Album 6,Indie,66,130602,0.61,0.24,0.57,163.9,Melancholic,2026,183.8,2.18
+TRK0023,City Lights 23,Dua Lipa,Album 70,Hip-Hop,66,170392,0.89,0.16,0.39,126.4,Romantic,2018,299.2,2.84
+TRK0024,Better Days 24,Olivia Rodrigo,Album 68,Hip-Hop,60,216303,0.79,0.36,0.63,139.9,Romantic,2015,857.26,3.61
+TRK0025,Dancing Alone 25,Coldplay,Album 66,Electronic,7,134958,0.75,0.53,0.9,104.0,Happy,2016,756.66,2.25
+TRK0026,Neon Nights 26,Coldplay,Album 5,Pop,47,197745,0.34,0.48,0.19,79.8,Melancholic,2011,899.55,3.3
+TRK0027,Wild Dreams 27,Rihanna,Album 7,Rock,62,232417,0.48,0.83,0.9,97.4,Chill,2015,619.4,3.87
+TRK0028,Lost Again 28,Ed Sheeran,Album 23,Hip-Hop,95,347675,0.57,0.47,0.89,180.4,Melancholic,2014,629.81,5.79
+TRK0029,Heartbeat 29,Rihanna,Album 46,Pop,53,140730,0.31,0.6,0.82,144.3,Energetic,2023,456.08,2.35
+TRK0030,Wild Dreams 30,Rihanna,Album 27,Latin,34,258447,0.41,0.65,0.64,112.9,Melancholic,2010,859.94,4.31
+TRK0031,Wild Dreams 31,Justin Bieber,Album 40,Pop,56,339783,0.44,0.17,0.63,170.6,Melancholic,2017,485.38,5.66
+TRK0032,Falling Stars 32,Dua Lipa,Album 14,Pop,17,313486,0.3,0.58,0.64,69.0,Romantic,2023,337.37,5.22
+TRK0033,Golden Hour 33,Dua Lipa,Album 59,Latin,9,341986,0.63,0.44,0.69,95.5,Melancholic,2024,608.39,5.7
+TRK0034,Heartbeat 34,Imagine Dragons,Album 26,Hip-Hop,68,160882,0.75,0.5,0.07,92.2,Romantic,2018,518.88,2.68
+TRK0035,Better Days 35,Justin Bieber,Album 6,Dance,99,312323,0.25,0.23,0.94,198.0,Melancholic,2013,117.91,5.21
+TRK0036,Midnight Drive 36,Dua Lipa,Album 60,Pop,85,354873,0.58,0.81,0.59,158.9,Happy,2015,373.15,5.91
+TRK0037,Lost Again 37,Adele,Album 73,Hip-Hop,58,198248,0.81,0.94,0.78,146.5,Happy,2013,297.73,3.3
+TRK0038,Lost Again 38,Ed Sheeran,Album 2,Pop,4,239673,0.78,0.17,0.4,60.7,Energetic,2021,804.51,3.99
+TRK0039,Summer Rain 39,Bruno Mars,Album 35,Indie,99,247402,0.84,0.66,0.06,85.8,Melancholic,2014,359.96,4.12
+TRK0040,Neon Nights 40,The Weeknd,Album 67,Electronic,45,238481,0.55,0.79,0.52,149.0,Romantic,2020,780.5,3.97
+TRK0041,City Lights 41,SZA,Album 57,R&B,29,189547,0.84,0.39,0.52,113.2,Energetic,2021,420.33,3.16
+TRK0042,Dancing Alone 42,Taylor Swift,Album 69,Hip-Hop,90,353013,0.39,0.81,0.46,189.4,Energetic,2025,715.85,5.88
+TRK0043,Stay With Me 43,Dua Lipa,Album 34,Pop,75,349560,0.48,0.68,0.37,167.1,Romantic,2016,128.6,5.83
+TRK0044,Afterglow 44,Dua Lipa,Album 30,Electronic,75,211376,0.34,0.93,0.28,122.6,Melancholic,2026,878.43,3.52
+TRK0045,Golden Hour 45,Olivia Rodrigo,Album 57,Hip-Hop,28,313270,0.56,0.97,0.54,164.9,Melancholic,2016,456.58,5.22
+TRK0046,Blue Skies 46,Taylor Swift,Album 13,Electronic,100,215406,0.51,0.19,0.4,196.6,Happy,2021,246.88,3.59
+TRK0047,Wild Dreams 47,Drake,Album 20,Indie,45,310755,0.39,0.52,0.95,124.5,Energetic,2021,229.49,5.18
+TRK0048,Better Days 48,Justin Bieber,Album 49,Dance,53,260341,0.79,0.61,0.21,150.0,Chill,2023,251.9,4.34
+TRK0049,Stay With Me 49,Bruno Mars,Album 54,R&B,75,232841,0.44,0.27,0.35,188.6,Romantic,2017,348.45,3.88
+TRK0050,Dancing Alone 50,Post Malone,Album 10,Pop,66,150732,0.41,0.43,0.32,94.8,Energetic,2023,681.67,2.51
+TRK0051,Dancing Alone 51,Olivia Rodrigo,Album 41,Rock,17,277102,0.3,0.98,0.56,184.1,Melancholic,2016,902.13,4.62
+TRK0052,City Lights 52,Billie Eilish,Album 30,Dance,30,197060,0.54,0.16,0.51,73.7,Energetic,2018,635.62,3.28
+TRK0053,Afterglow 53,Olivia Rodrigo,Album 41,Electronic,36,172046,0.44,0.53,0.65,150.8,Romantic,2018,519.85,2.87
+TRK0054,Ocean Eyes 54,Coldplay,Album 77,Electronic,95,166370,0.49,0.86,0.93,169.6,Happy,2021,426.22,2.77
+TRK0055,Ocean Eyes 55,Shawn Mendes,Album 7,R&B,72,355651,0.38,0.42,0.32,146.0,Melancholic,2020,786.8,5.93
+TRK0056,Midnight Drive 56,Bruno Mars,Album 80,Hip-Hop,36,144788,0.8,0.55,0.69,129.4,Happy,2011,807.19,2.41
+TRK0057,Heartbeat 57,SZA,Album 36,Latin,74,311646,0.93,0.97,0.07,146.4,Chill,2023,278.46,5.19
+TRK0058,City Lights 58,Maroon 5,Album 62,Dance,74,327875,0.59,0.55,0.29,81.2,Melancholic,2022,905.75,5.46
+TRK0059,Dancing Alone 59,Harry Styles,Album 34,Latin,39,127452,0.7,0.26,0.48,90.2,Melancholic,2011,375.42,2.12
+TRK0060,Stay With Me 60,Maroon 5,Album 25,Dance,40,261440,0.88,0.19,0.08,97.8,Energetic,2026,760.09,4.36
+TRK0061,Better Days 61,Bruno Mars,Album 62,Rock,90,258577,0.98,0.94,0.62,143.7,Energetic,2021,918.48,4.31
+TRK0062,Dancing Alone 62,The Weeknd,Album 56,Rock,56,206081,0.68,0.37,0.68,121.9,Happy,2011,668.5,3.43
+TRK0063,Afterglow 63,Adele,Album 12,Hip-Hop,15,280012,0.89,0.57,0.74,94.2,Melancholic,2018,153.56,4.67
+TRK0064,Blue Skies 64,Dua Lipa,Album 57,Latin,72,218081,0.91,0.23,0.53,183.6,Happy,2024,556.87,3.63
+TRK0065,Wild Dreams 65,Maroon 5,Album 61,Electronic,59,225526,0.82,0.51,0.61,112.3,Happy,2014,112.93,3.76
+TRK0066,Summer Rain 66,Ariana Grande,Album 32,R&B,51,223564,0.56,0.93,0.42,122.4,Energetic,2025,749.71,3.73
+TRK0067,Better Days 67,Ariana Grande,Album 75,Latin,73,312162,0.26,0.57,0.09,117.4,Happy,2017,267.32,5.2
+TRK0068,Afterglow 68,Ariana Grande,Album 52,Electronic,91,271956,0.21,0.97,0.14,85.5,Happy,2013,660.48,4.53
+TRK0069,Golden Hour 69,Sabrina Carpenter,Album 27,Latin,33,210971,0.57,0.37,0.66,162.4,Romantic,2016,864.59,3.52
+TRK0070,Ocean Eyes 70,Justin Bieber,Album 1,Latin,42,342425,0.59,0.57,0.98,122.8,Romantic,2018,172.04,5.71
+TRK0071,Dancing Alone 71,Rihanna,Album 54,Pop,19,312494,0.52,0.87,0.06,62.3,Chill,2021,373.28,5.21
+TRK0072,City Lights 72,Drake,Album 17,Rock,65,343868,0.64,0.53,0.57,195.0,Romantic,2025,614.8,5.73
+TRK0073,Wild Dreams 73,Imagine Dragons,Album 61,Indie,40,295320,0.63,0.38,0.75,174.2,Romantic,2013,398.73,4.92
+TRK0074,Golden Hour 74,The Weeknd,Album 43,Dance,34,213958,0.85,0.87,0.82,161.3,Chill,2026,166.16,3.57
+TRK0075,Stay With Me 75,The Weeknd,Album 38,Hip-Hop,70,305506,0.28,0.48,0.56,181.7,Romantic,2018,27.72,5.09
+TRK0076,Ocean Eyes 76,Billie Eilish,Album 14,Rock,41,199023,0.38,0.6,0.63,187.0,Energetic,2012,386.33,3.32
+TRK0077,Summer Rain 77,Rihanna,Album 57,Electronic,46,185023,0.82,0.97,0.7,107.2,Melancholic,2025,616.78,3.08
+TRK0078,Falling Stars 78,Bruno Mars,Album 14,Dance,44,228251,0.86,0.31,0.85,145.5,Happy,2015,545.33,3.8
+TRK0079,Heartbeat 79,Maroon 5,Album 34,Pop,26,352633,0.98,0.4,0.16,145.2,Chill,2020,148.51,5.88
+TRK0080,Stay With Me 80,Ed Sheeran,Album 67,Electronic,12,256304,0.88,0.18,0.91,97.4,Chill,2021,428.21,4.27
+TRK0081,Blue Skies 81,Taylor Swift,Album 74,Rock,83,212086,0.89,0.48,0.07,91.1,Chill,2010,351.06,3.53
+TRK0082,Wild Dreams 82,Olivia Rodrigo,Album 80,Hip-Hop,9,230836,0.45,0.32,0.83,75.9,Melancholic,2013,260.56,3.85
+TRK0083,City Lights 83,Ed Sheeran,Album 77,Electronic,32,189892,0.51,0.72,0.12,152.3,Romantic,2021,692.83,3.16
+TRK0084,Lost Again 84,Taylor Swift,Album 45,R&B,67,278101,0.41,0.3,0.23,169.3,Energetic,2015,294.24,4.64
+TRK0085,Neon Nights 85,Drake,Album 17,Indie,13,204102,0.67,0.72,0.05,166.5,Energetic,2010,513.18,3.4
+TRK0086,Stay With Me 86,Rihanna,Album 68,Rock,66,253056,0.93,0.37,0.46,104.3,Melancholic,2010,877.07,4.22
+TRK0087,Golden Hour 87,Post Malone,Album 65,Dance,74,208756,0.47,0.45,0.36,88.7,Energetic,2024,512.36,3.48
+TRK0088,Summer Rain 88,Taylor Swift,Album 80,Pop,66,196972,0.63,0.44,0.2,123.5,Chill,2012,586.21,3.28
+TRK0089,Dancing Alone 89,Olivia Rodrigo,Album 53,Dance,30,352857,0.43,0.75,0.47,136.6,Happy,2011,69.68,5.88
+TRK0090,Lost Again 90,Olivia Rodrigo,Album 12,Pop,1,202975,0.33,0.54,0.42,188.7,Chill,2019,169.31,3.38
+TRK0091,Wild Dreams 91,Olivia Rodrigo,Album 41,Indie,89,136924,0.35,0.45,0.76,182.5,Romantic,2012,95.99,2.28
+TRK0092,Lost Again 92,Rihanna,Album 36,Rock,32,210862,0.25,0.87,0.88,188.2,Energetic,2021,726.6,3.51
+TRK0093,Lost Again 93,Ariana Grande,Album 68,R&B,81,247715,0.94,0.63,0.66,179.0,Energetic,2019,794.14,4.13
+TRK0094,Afterglow 94,Shawn Mendes,Album 32,Pop,19,142713,0.51,0.33,0.17,195.0,Energetic,2021,177.21,2.38
+TRK0095,Better Days 95,Coldplay,Album 27,Indie,16,193364,0.85,0.91,0.32,125.2,Melancholic,2018,208.39,3.22
+TRK0096,Summer Rain 96,Olivia Rodrigo,Album 7,Hip-Hop,78,159855,0.73,0.44,0.9,66.6,Melancholic,2023,307.11,2.66
+TRK0097,Falling Stars 97,Justin Bieber,Album 67,Indie,94,240156,0.35,0.18,0.13,71.7,Happy,2020,561.56,4.0
+TRK0098,Stay With Me 98,Harry Styles,Album 61,Indie,86,293548,0.34,0.57,0.43,114.6,Happy,2017,590.74,4.89
+TRK0099,Neon Nights 99,Sabrina Carpenter,Album 4,Dance,75,352436,0.83,0.25,0.93,96.1,Chill,2010,652.45,5.87
+TRK0100,City Lights 100,Sabrina Carpenter,Album 35,Indie,24,213383,0.41,0.35,0.93,83.8,Melancholic,2014,859.94,3.56
+TRK0101,Lost Again 101,Sabrina Carpenter,Album 39,Rock,92,327182,0.91,0.78,0.43,193.4,Energetic,2012,280.36,5.45
+TRK0102,City Lights 102,Harry Styles,Album 38,Indie,67,171489,0.31,0.26,0.67,87.4,Melancholic,2010,625.86,2.86
+TRK0103,Lost Again 103,SZA,Album 74,Dance,17,307320,0.73,0.83,0.47,194.3,Romantic,2014,531.78,5.12
+TRK0104,Midnight Drive 104,Ed Sheeran,Album 13,Rock,13,255041,0.84,0.94,0.75,166.5,Energetic,2013,290.61,4.25
+TRK0105,Dancing Alone 105,Olivia Rodrigo,Album 25,Pop,87,301962,0.38,0.66,0.08,149.7,Chill,2011,862.05,5.03
+TRK0106,Dancing Alone 106,Bruno Mars,Album 15,Latin,27,301330,0.42,0.75,0.18,154.6,Chill,2015,90.8,5.02
+TRK0107,Dancing Alone 107,Coldplay,Album 20,Hip-Hop,77,247784,0.95,0.75,0.62,106.4,Happy,2018,676.43,4.13
+TRK0108,Neon Nights 108,Bruno Mars,Album 73,Electronic,14,181781,0.41,0.98,0.27,150.5,Energetic,2013,691.51,3.03
+TRK0109,Ocean Eyes 109,Shawn Mendes,Album 76,Hip-Hop,28,246284,0.54,0.44,0.67,86.1,Chill,2014,869.57,4.1
+TRK0110,Stay With Me 110,Maroon 5,Album 4,Hip-Hop,28,318430,0.54,0.29,0.38,191.3,Chill,2010,492.7,5.31
+TRK0111,Summer Rain 111,Olivia Rodrigo,Album 51,Dance,28,352959,0.4,0.59,0.87,102.3,Happy,2010,305.61,5.88
+TRK0112,Dancing Alone 112,Adele,Album 19,Hip-Hop,68,342602,0.81,0.6,0.81,95.7,Romantic,2012,786.37,5.71
+TRK0113,Heartbeat 113,Harry Styles,Album 16,Indie,92,163552,0.8,0.3,0.51,159.6,Melancholic,2017,732.29,2.73
+TRK0114,Wild Dreams 114,Billie Eilish,Album 24,Indie,91,263375,0.5,0.67,0.77,151.9,Energetic,2021,475.35,4.39
+TRK0115,Ocean Eyes 115,Post Malone,Album 16,Pop,74,145102,0.85,0.16,0.3,123.2,Energetic,2023,729.49,2.42
+TRK0116,Heartbeat 116,Sabrina Carpenter,Album 40,Hip-Hop,20,280548,0.37,0.93,0.51,148.5,Melancholic,2020,254.56,4.68
+TRK0117,Midnight Drive 117,Ariana Grande,Album 80,Dance,97,358161,0.2,0.37,0.23,82.3,Energetic,2020,560.07,5.97
+TRK0118,City Lights 118,Imagine Dragons,Album 47,Electronic,54,132618,0.65,0.18,0.85,154.3,Romantic,2025,821.94,2.21
+TRK0119,Falling Stars 119,Taylor Swift,Album 58,Pop,55,277578,0.98,0.24,0.82,97.9,Energetic,2014,302.15,4.63
+TRK0120,Golden Hour 120,Ed Sheeran,Album 40,Latin,70,346925,0.23,0.35,0.89,98.2,Energetic,2023,459.42,5.78
+TRK0121,Wild Dreams 121,Drake,Album 2,Rock,77,323325,0.36,0.38,0.87,82.7,Energetic,2025,903.5,5.39
+TRK0122,Stay With Me 122,Adele,Album 7,Pop,96,214196,0.6,0.18,0.94,106.5,Romantic,2019,758.32,3.57
+TRK0123,Neon Nights 123,Dua Lipa,Album 22,Latin,58,144941,0.83,0.38,0.26,106.4,Romantic,2024,842.7,2.42
+TRK0124,Ocean Eyes 124,Drake,Album 20,Pop,61,341737,0.27,0.31,0.92,123.6,Energetic,2012,366.05,5.7
+TRK0125,Lost Again 125,Sabrina Carpenter,Album 68,Electronic,75,341118,0.51,0.47,0.58,86.7,Happy,2024,946.68,5.69
+TRK0126,Heartbeat 126,Ariana Grande,Album 68,Latin,25,258955,0.78,0.47,0.44,87.0,Melancholic,2019,145.02,4.32
+TRK0127,Golden Hour 127,Coldplay,Album 69,Electronic,31,354935,0.49,0.43,0.57,135.8,Melancholic,2013,492.88,5.92
+TRK0128,Dancing Alone 128,Billie Eilish,Album 52,Electronic,63,121108,0.35,0.43,0.37,78.0,Happy,2011,455.36,2.02
+TRK0129,Heartbeat 129,Bruno Mars,Album 45,R&B,6,267987,0.35,0.23,0.32,156.4,Chill,2022,758.53,4.47
+TRK0130,Neon Nights 130,Billie Eilish,Album 52,Hip-Hop,32,129250,0.52,0.17,0.27,192.2,Melancholic,2017,863.2,2.15
+TRK0131,Heartbeat 131,SZA,Album 33,Electronic,72,344567,0.57,0.32,0.13,119.8,Chill,2015,694.61,5.74
+TRK0132,Heartbeat 132,Coldplay,Album 54,Latin,98,283301,0.87,0.79,0.51,186.2,Melancholic,2016,595.51,4.72
+TRK0133,Golden Hour 133,Drake,Album 64,Pop,52,339223,0.7,0.98,0.88,73.8,Romantic,2026,406.11,5.65
+TRK0134,Heartbeat 134,Billie Eilish,Album 62,Latin,40,255040,0.74,0.93,0.64,66.0,Melancholic,2017,484.86,4.25
+TRK0135,Dancing Alone 135,Dua Lipa,Album 50,R&B,44,139983,0.97,0.57,0.53,161.0,Happy,2011,483.88,2.33
+TRK0136,Summer Rain 136,Post Malone,Album 5,Electronic,69,126367,0.52,0.6,0.45,166.5,Energetic,2014,19.45,2.11
+TRK0137,Neon Nights 137,Ariana Grande,Album 58,Hip-Hop,54,200537,0.51,0.41,0.48,178.0,Energetic,2012,477.94,3.34
+TRK0138,Midnight Drive 138,Imagine Dragons,Album 30,Electronic,2,298431,0.92,0.8,0.24,68.0,Melancholic,2021,813.19,4.97
+TRK0139,Afterglow 139,Harry Styles,Album 60,Hip-Hop,54,156247,0.39,0.79,0.82,168.8,Chill,2023,673.84,2.6
+TRK0140,Wild Dreams 140,Rihanna,Album 44,Rock,40,324515,0.77,0.86,0.23,112.7,Chill,2024,755.94,5.41
+TRK0141,Blue Skies 141,Post Malone,Album 71,Indie,70,177476,0.79,0.9,0.72,102.5,Happy,2020,371.02,2.96
+TRK0142,Falling Stars 142,Rihanna,Album 28,Pop,88,239140,0.28,0.51,0.76,84.2,Romantic,2023,502.57,3.99
+TRK0143,Summer Rain 143,Maroon 5,Album 75,R&B,97,168739,0.57,0.79,0.58,199.4,Melancholic,2017,31.91,2.81
+TRK0144,Wild Dreams 144,Adele,Album 68,Electronic,61,231782,0.36,0.83,0.85,68.9,Happy,2020,363.91,3.86
+TRK0145,Blue Skies 145,Harry Styles,Album 27,Hip-Hop,36,228522,0.34,0.41,0.32,175.8,Chill,2011,450.75,3.81
+TRK0146,Lost Again 146,Coldplay,Album 39,Rock,44,121313,0.56,0.93,0.87,149.5,Chill,2019,242.52,2.02
+TRK0147,Midnight Drive 147,Adele,Album 43,Rock,17,256275,0.43,0.23,0.73,162.9,Melancholic,2019,29.78,4.27
+TRK0148,Falling Stars 148,Bruno Mars,Album 62,Indie,94,308796,0.82,0.99,0.79,159.6,Energetic,2010,655.92,5.15
+TRK0149,Lost Again 149,Shawn Mendes,Album 56,Latin,85,344707,0.91,0.8,0.67,180.2,Chill,2019,413.39,5.75
+TRK0150,Midnight Drive 150,Olivia Rodrigo,Album 69,Dance,86,199372,0.83,0.23,0.84,85.7,Chill,2022,394.95,3.32
+TRK0151,Lost Again 151,Adele,Album 30,Hip-Hop,33,331341,0.41,0.7,0.97,60.1,Energetic,2016,237.56,5.52
+TRK0152,Summer Rain 152,Post Malone,Album 41,Pop,32,330904,0.41,0.18,0.44,143.8,Chill,2019,510.99,5.52
+TRK0153,Better Days 153,Ariana Grande,Album 35,Pop,86,357212,0.4,0.8,0.81,109.5,Happy,2014,416.18,5.95
+TRK0154,Summer Rain 154,Olivia Rodrigo,Album 73,Electronic,54,209534,0.31,0.82,0.74,77.3,Melancholic,2014,450.34,3.49
+TRK0155,Wild Dreams 155,Justin Bieber,Album 25,Hip-Hop,71,324214,0.94,0.66,0.47,86.1,Energetic,2012,551.87,5.4
+TRK0156,Neon Nights 156,Bruno Mars,Album 47,Hip-Hop,49,255619,0.51,0.87,0.91,106.4,Chill,2015,6.11,4.26
+TRK0157,Golden Hour 157,Harry Styles,Album 10,Dance,44,133985,0.38,0.23,0.42,69.8,Romantic,2023,862.32,2.23
+TRK0158,Heartbeat 158,Sabrina Carpenter,Album 69,Dance,63,184882,0.86,0.38,0.58,68.0,Romantic,2025,67.63,3.08
+TRK0159,Ocean Eyes 159,Taylor Swift,Album 31,Dance,82,281293,0.51,0.5,0.15,188.2,Happy,2020,428.43,4.69
+TRK0160,Dancing Alone 160,Imagine Dragons,Album 28,Rock,33,158541,0.23,0.19,0.26,103.7,Happy,2020,197.08,2.64
+TRK0161,Blue Skies 161,Dua Lipa,Album 47,Electronic,81,224336,0.33,0.53,0.83,197.5,Happy,2020,497.64,3.74
+TRK0162,Neon Nights 162,SZA,Album 40,Electronic,24,305978,0.7,0.37,0.42,195.0,Romantic,2018,266.29,5.1
+TRK0163,Wild Dreams 163,The Weeknd,Album 68,Hip-Hop,40,155942,0.81,0.48,0.42,80.0,Romantic,2017,817.02,2.6
+TRK0164,Wild Dreams 164,Ariana Grande,Album 43,Electronic,92,239182,0.36,0.51,0.28,160.1,Romantic,2020,376.6,3.99
+TRK0165,Wild Dreams 165,Justin Bieber,Album 42,Electronic,96,171566,0.92,0.89,0.51,144.1,Romantic,2023,606.85,2.86
+TRK0166,Lost Again 166,Post Malone,Album 9,R&B,93,248757,0.86,0.38,0.8,156.7,Energetic,2017,236.51,4.15
+TRK0167,Summer Rain 167,Bruno Mars,Album 2,Dance,31,177770,0.86,0.9,0.88,73.5,Energetic,2019,18.53,2.96
+TRK0168,City Lights 168,Maroon 5,Album 32,Indie,85,351700,0.38,0.51,0.12,86.4,Romantic,2017,384.01,5.86
+TRK0169,Afterglow 169,Rihanna,Album 80,Electronic,94,138408,0.24,0.43,0.58,70.7,Chill,2014,509.71,2.31
+TRK0170,Midnight Drive 170,Ed Sheeran,Album 74,Indie,98,351260,0.88,0.57,0.48,144.6,Melancholic,2014,436.62,5.85
+TRK0171,Golden Hour 171,Shawn Mendes,Album 51,Dance,2,310050,0.44,0.5,0.62,198.1,Melancholic,2011,913.92,5.17
+TRK0172,Golden Hour 172,Sabrina Carpenter,Album 51,Electronic,75,325354,0.68,0.37,0.47,154.1,Melancholic,2017,671.53,5.42
+TRK0173,Dancing Alone 173,Sabrina Carpenter,Album 32,Rock,100,324363,0.79,0.57,0.42,159.5,Melancholic,2022,945.89,5.41
+TRK0174,Stay With Me 174,Taylor Swift,Album 15,Dance,77,165026,0.3,0.28,0.49,197.8,Chill,2021,280.38,2.75
+TRK0175,Stay With Me 175,Sabrina Carpenter,Album 1,Indie,23,343462,0.81,0.45,0.59,154.9,Happy,2026,749.62,5.72
+TRK0176,Wild Dreams 176,SZA,Album 28,Latin,77,262626,0.93,0.63,0.52,65.6,Energetic,2010,527.82,4.38
+TRK0177,Stay With Me 177,Justin Bieber,Album 26,Hip-Hop,10,350918,0.77,0.5,0.49,181.4,Romantic,2022,581.21,5.85
+TRK0178,City Lights 178,Taylor Swift,Album 16,R&B,48,330756,0.54,0.84,0.81,111.1,Romantic,2023,936.56,5.51
+TRK0179,Better Days 179,Bruno Mars,Album 21,Latin,63,259107,0.88,0.37,0.74,60.6,Chill,2017,621.32,4.32
+TRK0180,Ocean Eyes 180,Rihanna,Album 2,Electronic,46,209871,0.61,0.96,0.37,131.0,Chill,2014,853.89,3.5
+TRK0181,Blue Skies 181,SZA,Album 49,Latin,70,148149,0.78,0.81,0.79,191.2,Energetic,2016,689.49,2.47
+TRK0182,City Lights 182,Ed Sheeran,Album 75,Pop,24,144265,0.84,0.96,0.84,96.0,Melancholic,2021,121.1,2.4
+TRK0183,Ocean Eyes 183,Shawn Mendes,Album 56,Pop,61,213530,0.78,0.85,0.19,128.8,Happy,2024,664.48,3.56
+TRK0184,Stay With Me 184,Shawn Mendes,Album 36,Dance,65,314631,0.42,0.27,0.59,84.3,Chill,2020,460.15,5.24
+TRK0185,Ocean Eyes 185,Dua Lipa,Album 34,Rock,64,241283,0.29,0.59,0.32,68.1,Chill,2018,872.87,4.02
+TRK0186,Wild Dreams 186,Olivia Rodrigo,Album 25,Electronic,29,235623,0.39,0.29,0.74,71.3,Melancholic,2021,766.51,3.93
+TRK0187,City Lights 187,Drake,Album 12,R&B,30,178669,0.59,0.84,0.27,161.8,Energetic,2011,99.02,2.98
+TRK0188,Afterglow 188,Justin Bieber,Album 48,R&B,26,255454,0.59,0.64,0.67,181.0,Happy,2020,127.31,4.26
+TRK0189,Falling Stars 189,Drake,Album 46,Latin,46,273138,0.65,0.37,0.29,80.1,Chill,2010,66.22,4.55
+TRK0190,Summer Rain 190,Harry Styles,Album 1,Pop,59,355715,0.51,0.93,0.53,100.4,Happy,2026,468.63,5.93
+TRK0191,Stay With Me 191,Shawn Mendes,Album 34,Dance,36,295060,0.81,0.25,0.93,87.3,Energetic,2025,76.83,4.92
+TRK0192,Neon Nights 192,Harry Styles,Album 23,Latin,41,265731,0.91,0.62,0.4,63.8,Melancholic,2018,687.52,4.43
+TRK0193,Neon Nights 193,Rihanna,Album 14,Indie,28,338419,0.39,0.76,0.86,137.5,Energetic,2016,524.79,5.64
+TRK0194,Afterglow 194,Rihanna,Album 57,R&B,22,221995,0.77,0.2,0.97,158.0,Melancholic,2022,794.11,3.7
+TRK0195,Blue Skies 195,Taylor Swift,Album 43,Hip-Hop,66,344388,0.73,0.65,0.86,150.7,Romantic,2020,265.88,5.74
+TRK0196,Golden Hour 196,Imagine Dragons,Album 51,Indie,82,208796,0.61,0.84,0.2,114.3,Melancholic,2021,493.23,3.48
+TRK0197,Afterglow 197,SZA,Album 58,R&B,29,150667,0.35,0.21,0.81,137.7,Chill,2018,111.69,2.51
+TRK0198,Golden Hour 198,Justin Bieber,Album 79,Hip-Hop,86,220229,0.82,0.58,0.08,73.2,Melancholic,2014,840.39,3.67
+TRK0199,Afterglow 199,Taylor Swift,Album 65,Rock,57,150904,0.95,0.37,0.42,81.6,Chill,2011,166.34,2.52
+TRK0200,Blue Skies 200,Taylor Swift,Album 50,Latin,16,148415,0.76,0.71,0.86,190.5,Energetic,2014,97.33,2.47
+TRK0201,Afterglow 201,Bruno Mars,Album 71,Rock,36,331490,0.92,0.25,0.69,166.6,Romantic,2018,194.88,5.52
+TRK0202,Better Days 202,Sabrina Carpenter,Album 39,Hip-Hop,0,310740,0.97,0.94,0.55,189.2,Chill,2017,765.94,5.18
+TRK0203,Ocean Eyes 203,Dua Lipa,Album 79,Indie,3,173091,0.47,0.9,0.41,188.3,Chill,2018,100.61,2.88
+TRK0204,Stay With Me 204,Dua Lipa,Album 61,Hip-Hop,33,321052,0.7,0.31,0.81,150.9,Happy,2014,583.74,5.35
+TRK0205,Wild Dreams 205,Ed Sheeran,Album 53,Latin,45,136536,0.57,0.42,0.71,190.0,Happy,2025,708.9,2.28
+TRK0206,Falling Stars 206,Justin Bieber,Album 73,Dance,80,188255,0.97,0.64,0.49,118.3,Energetic,2016,713.55,3.14
+TRK0207,Dancing Alone 207,The Weeknd,Album 42,Latin,13,289465,0.27,0.75,0.88,60.5,Melancholic,2024,180.64,4.82
+TRK0208,Blue Skies 208,Justin Bieber,Album 58,Latin,84,192911,0.52,0.52,0.26,68.8,Chill,2016,58.64,3.22
+TRK0209,Falling Stars 209,Adele,Album 23,Hip-Hop,23,295321,0.88,0.28,0.21,75.3,Energetic,2017,426.42,4.92
+TRK0210,Dancing Alone 210,Adele,Album 78,Hip-Hop,13,329841,0.42,0.24,0.65,73.3,Melancholic,2020,192.44,5.5
+TRK0211,Falling Stars 211,Post Malone,Album 50,Rock,70,135854,0.81,0.99,0.95,109.2,Romantic,2014,664.34,2.26
+TRK0212,Stay With Me 212,Bruno Mars,Album 63,R&B,78,125752,0.5,0.53,0.28,158.2,Happy,2013,338.92,2.1
+TRK0213,Dancing Alone 213,SZA,Album 37,Latin,61,345601,0.96,0.88,0.28,170.7,Energetic,2016,426.94,5.76
+TRK0214,Wild Dreams 214,Harry Styles,Album 70,Indie,11,244910,0.89,0.56,0.18,142.6,Happy,2023,107.9,4.08
+TRK0215,Dancing Alone 215,Rihanna,Album 6,Indie,11,241554,0.44,0.92,0.85,80.5,Chill,2012,539.22,4.03
+TRK0216,Summer Rain 216,Harry Styles,Album 10,Latin,39,231282,0.8,0.22,0.26,164.7,Chill,2017,176.33,3.85
+TRK0217,Golden Hour 217,Bruno Mars,Album 41,Indie,45,224067,0.46,0.25,0.52,109.7,Romantic,2021,645.07,3.73
+TRK0218,Golden Hour 218,Adele,Album 59,R&B,100,285631,0.67,0.93,0.97,61.8,Happy,2022,67.7,4.76
+TRK0219,Wild Dreams 219,Ariana Grande,Album 65,R&B,28,259139,0.71,0.95,0.06,99.3,Chill,2017,927.1,4.32
+TRK0220,Better Days 220,Justin Bieber,Album 36,Electronic,19,159214,0.85,0.41,0.57,106.3,Chill,2011,650.33,2.65
+TRK0221,Golden Hour 221,Ed Sheeran,Album 52,Pop,95,270393,0.22,0.45,0.53,98.4,Chill,2010,172.72,4.51
+TRK0222,Wild Dreams 222,Rihanna,Album 45,Indie,15,280400,0.37,0.53,0.8,173.7,Romantic,2017,13.49,4.67
+TRK0223,Stay With Me 223,Olivia Rodrigo,Album 77,Indie,2,147264,0.76,0.5,0.38,166.4,Chill,2023,317.81,2.45
+TRK0224,Falling Stars 224,Ed Sheeran,Album 53,Indie,42,210416,0.64,0.31,0.43,157.4,Chill,2010,145.26,3.51
+TRK0225,Stay With Me 225,Harry Styles,Album 34,Electronic,40,309722,0.59,0.9,0.21,79.5,Energetic,2025,207.57,5.16
+TRK0226,Summer Rain 226,Ed Sheeran,Album 78,Dance,62,268492,0.24,0.36,0.74,173.1,Romantic,2021,829.13,4.47
+TRK0227,Lost Again 227,SZA,Album 9,Latin,88,152728,0.47,0.74,0.78,154.8,Happy,2010,573.08,2.55
+TRK0228,Heartbeat 228,Taylor Swift,Album 79,Electronic,94,129622,0.87,0.21,0.18,87.3,Melancholic,2015,167.72,2.16
+TRK0229,Heartbeat 229,Adele,Album 13,R&B,29,259491,0.22,0.18,0.42,150.7,Melancholic,2013,528.87,4.32
+TRK0230,City Lights 230,Post Malone,Album 24,Pop,99,230814,0.51,0.7,0.88,127.7,Romantic,2026,243.07,3.85
+TRK0231,Wild Dreams 231,SZA,Album 66,Dance,63,350653,0.94,0.43,0.05,121.5,Energetic,2019,927.39,5.84
+TRK0232,Lost Again 232,Drake,Album 59,Latin,7,245340,0.24,0.7,0.33,75.7,Romantic,2015,31.22,4.09
+TRK0233,Midnight Drive 233,Rihanna,Album 78,Indie,94,343558,0.78,0.23,0.57,132.6,Energetic,2014,695.73,5.73
+TRK0234,Dancing Alone 234,Harry Styles,Album 60,Dance,13,171438,0.4,0.95,0.36,74.0,Chill,2019,734.37,2.86
+TRK0235,Ocean Eyes 235,Ariana Grande,Album 51,Dance,59,227361,0.88,0.78,0.3,83.0,Chill,2010,63.9,3.79
+TRK0236,Stay With Me 236,Post Malone,Album 28,Dance,79,153509,0.78,0.89,0.48,78.6,Happy,2014,163.36,2.56
+TRK0237,Neon Nights 237,SZA,Album 1,Electronic,25,257815,0.89,0.26,0.22,193.6,Melancholic,2012,365.15,4.3
+TRK0238,Wild Dreams 238,Coldplay,Album 10,Pop,27,165234,0.37,0.42,0.54,99.9,Chill,2020,824.76,2.75
+TRK0239,Summer Rain 239,SZA,Album 24,Pop,48,238143,0.61,0.46,0.71,109.7,Chill,2021,510.2,3.97
+TRK0240,Neon Nights 240,Maroon 5,Album 4,Hip-Hop,89,202594,0.81,0.6,0.59,105.1,Melancholic,2017,622.58,3.38
+TRK0241,City Lights 241,Olivia Rodrigo,Album 41,R&B,22,164575,0.39,0.4,0.14,185.8,Energetic,2012,743.88,2.74
+TRK0242,Heartbeat 242,Harry Styles,Album 63,Indie,67,143234,0.38,0.2,0.84,138.8,Romantic,2016,786.73,2.39
+TRK0243,Golden Hour 243,Sabrina Carpenter,Album 78,R&B,45,242892,0.22,0.46,0.21,188.7,Chill,2024,452.52,4.05
+TRK0244,Neon Nights 244,Imagine Dragons,Album 40,Pop,11,347357,0.95,0.36,0.76,102.0,Chill,2013,483.4,5.79
+TRK0245,Neon Nights 245,Harry Styles,Album 71,Hip-Hop,71,167699,0.75,0.47,0.39,76.1,Romantic,2012,682.13,2.79
+TRK0246,Golden Hour 246,Billie Eilish,Album 79,Latin,84,217198,0.7,0.32,0.78,137.9,Energetic,2011,250.25,3.62
+TRK0247,Dancing Alone 247,Bruno Mars,Album 69,Latin,58,173905,0.78,0.37,0.24,108.4,Happy,2023,811.78,2.9
+TRK0248,Wild Dreams 248,Coldplay,Album 38,R&B,17,314153,0.61,0.68,0.22,172.3,Melancholic,2012,19.85,5.24
+TRK0249,Dancing Alone 249,Coldplay,Album 27,Dance,15,219577,0.57,0.48,0.51,183.1,Energetic,2019,186.06,3.66
+TRK0250,Midnight Drive 250,Dua Lipa,Album 79,Indie,42,353861,0.55,0.44,0.08,126.2,Romantic,2026,760.21,5.9
+TRK0251,City Lights 251,Shawn Mendes,Album 20,Latin,51,178840,0.7,0.6,0.26,196.0,Chill,2020,323.31,2.98
+TRK0252,Ocean Eyes 252,Ed Sheeran,Album 33,Latin,55,139376,0.36,0.8,0.72,137.4,Energetic,2017,142.43,2.32
+TRK0253,City Lights 253,Taylor Swift,Album 6,Indie,24,259805,0.89,0.47,0.83,97.9,Romantic,2013,177.5,4.33
+TRK0254,Summer Rain 254,Rihanna,Album 64,R&B,50,276401,0.83,0.64,0.13,128.5,Melancholic,2010,504.27,4.61
+TRK0255,Neon Nights 255,Justin Bieber,Album 52,Indie,29,357778,0.47,0.96,0.87,65.2,Chill,2012,803.89,5.96
+TRK0256,City Lights 256,Drake,Album 7,Rock,69,329139,0.65,0.59,0.79,172.6,Romantic,2026,67.21,5.49
+TRK0257,Stay With Me 257,SZA,Album 18,Rock,80,332201,0.31,0.91,0.86,74.2,Melancholic,2012,29.05,5.54
+TRK0258,Golden Hour 258,Billie Eilish,Album 45,Electronic,65,272216,0.96,0.82,0.7,103.2,Romantic,2010,441.96,4.54
+TRK0259,City Lights 259,Ed Sheeran,Album 44,Electronic,0,206355,0.9,0.2,0.68,139.1,Happy,2023,908.38,3.44
+TRK0260,Heartbeat 260,SZA,Album 65,Electronic,100,222966,0.92,0.51,0.54,66.0,Happy,2017,265.13,3.72
+TRK0261,Dancing Alone 261,Dua Lipa,Album 22,R&B,2,152098,0.46,0.74,0.66,71.1,Chill,2016,911.22,2.53
+TRK0262,City Lights 262,Justin Bieber,Album 74,R&B,100,223458,0.33,0.98,0.9,157.5,Happy,2022,843.31,3.72
+TRK0263,Summer Rain 263,Rihanna,Album 36,Pop,3,207465,0.37,0.54,0.14,70.0,Romantic,2018,269.05,3.46
+TRK0264,Better Days 264,Rihanna,Album 66,Electronic,52,128615,0.27,0.23,0.34,126.8,Melancholic,2025,776.12,2.14
+TRK0265,Blue Skies 265,Billie Eilish,Album 20,Electronic,10,169072,0.29,0.62,0.12,107.4,Energetic,2017,651.61,2.82
+TRK0266,Heartbeat 266,Harry Styles,Album 3,Latin,9,248304,0.26,0.26,0.93,91.9,Energetic,2022,486.28,4.14
+TRK0267,Wild Dreams 267,Sabrina Carpenter,Album 5,Electronic,69,208642,0.97,0.78,0.46,86.4,Romantic,2024,401.83,3.48
+TRK0268,Afterglow 268,Adele,Album 30,R&B,73,358451,0.26,0.58,0.68,166.9,Energetic,2017,774.75,5.97
+TRK0269,Neon Nights 269,Ed Sheeran,Album 77,Pop,11,234847,0.3,0.76,0.83,193.2,Energetic,2014,753.45,3.91
+TRK0270,Heartbeat 270,Billie Eilish,Album 4,Hip-Hop,98,350090,0.85,0.88,0.97,79.6,Energetic,2026,719.11,5.83
+TRK0271,Summer Rain 271,Post Malone,Album 30,Rock,32,278571,0.65,0.68,0.2,194.4,Chill,2013,948.34,4.64
+TRK0272,Midnight Drive 272,Shawn Mendes,Album 9,R&B,32,129695,0.8,0.66,0.79,143.3,Happy,2010,454.64,2.16
+TRK0273,City Lights 273,The Weeknd,Album 75,Rock,29,168827,0.69,0.78,0.88,149.8,Energetic,2019,766.6,2.81
+TRK0274,Blue Skies 274,SZA,Album 55,R&B,46,289391,0.89,0.86,0.1,159.4,Melancholic,2026,819.37,4.82
+TRK0275,Wild Dreams 275,Olivia Rodrigo,Album 62,Dance,17,250828,0.7,0.88,0.75,158.6,Happy,2011,201.1,4.18
+TRK0276,Ocean Eyes 276,Shawn Mendes,Album 58,Hip-Hop,42,192423,0.61,0.18,0.38,174.8,Chill,2024,40.06,3.21
+TRK0277,Ocean Eyes 277,Drake,Album 53,Rock,21,245300,0.76,0.62,0.65,127.7,Chill,2024,384.57,4.09
+TRK0278,Dancing Alone 278,Ed Sheeran,Album 62,Hip-Hop,5,336718,0.55,0.33,0.53,134.7,Melancholic,2025,813.91,5.61
+TRK0279,Midnight Drive 279,Imagine Dragons,Album 1,Rock,37,213290,0.47,0.87,0.29,105.3,Energetic,2017,274.72,3.55
+TRK0280,Golden Hour 280,Maroon 5,Album 70,Indie,67,130827,0.56,0.69,0.18,74.7,Energetic,2014,665.04,2.18
+TRK0281,Summer Rain 281,Maroon 5,Album 60,Pop,77,194630,0.33,0.5,0.16,153.0,Romantic,2018,7.08,3.24
+TRK0282,Ocean Eyes 282,Sabrina Carpenter,Album 60,Rock,35,344610,0.82,0.31,0.15,64.7,Chill,2012,337.66,5.74
+TRK0283,Stay With Me 283,Ed Sheeran,Album 32,Pop,32,302827,0.4,0.43,0.64,98.6,Romantic,2024,584.78,5.05
+TRK0284,Ocean Eyes 284,Ed Sheeran,Album 65,Latin,79,320995,0.32,0.74,0.38,73.2,Happy,2021,123.36,5.35
+TRK0285,Wild Dreams 285,Adele,Album 31,Indie,68,338786,0.39,0.32,0.25,86.7,Happy,2018,851.79,5.65
+TRK0286,Blue Skies 286,Justin Bieber,Album 4,Hip-Hop,84,148201,0.86,0.23,0.69,149.4,Melancholic,2018,148.54,2.47
+TRK0287,City Lights 287,The Weeknd,Album 73,Hip-Hop,91,187841,0.46,0.9,0.69,148.0,Romantic,2022,864.31,3.13
+TRK0288,Heartbeat 288,Post Malone,Album 19,Pop,82,134357,0.74,0.79,0.55,118.9,Happy,2018,205.65,2.24
+TRK0289,Heartbeat 289,Bruno Mars,Album 9,R&B,94,121136,0.87,0.32,0.92,72.6,Energetic,2024,944.57,2.02
+TRK0290,Ocean Eyes 290,The Weeknd,Album 50,Dance,42,320330,0.26,0.4,0.41,120.7,Happy,2025,574.55,5.34
+TRK0291,Lost Again 291,Taylor Swift,Album 19,Electronic,39,344868,0.8,0.97,0.83,109.4,Romantic,2026,80.22,5.75
+TRK0292,Summer Rain 292,Adele,Album 69,Latin,32,157381,0.44,0.74,0.12,160.9,Romantic,2020,62.11,2.62
+TRK0293,Blue Skies 293,SZA,Album 36,Rock,23,293321,0.37,0.66,0.74,141.1,Chill,2022,71.27,4.89
+TRK0294,Summer Rain 294,Olivia Rodrigo,Album 1,Rock,75,248376,0.74,0.41,0.97,128.8,Chill,2015,560.44,4.14
+TRK0295,Heartbeat 295,Drake,Album 77,R&B,72,136614,0.91,0.4,0.84,128.2,Chill,2010,769.12,2.28
+TRK0296,Ocean Eyes 296,Imagine Dragons,Album 42,Hip-Hop,80,339779,0.43,0.18,0.59,195.3,Chill,2016,382.87,5.66
+TRK0297,Lost Again 297,Shawn Mendes,Album 22,Latin,16,329098,0.64,0.76,0.63,165.9,Chill,2024,422.65,5.48
+TRK0298,Wild Dreams 298,Adele,Album 55,Hip-Hop,49,256188,0.43,0.19,0.38,129.6,Chill,2012,559.86,4.27
+TRK0299,Summer Rain 299,Coldplay,Album 43,R&B,22,289893,0.63,0.15,0.68,127.1,Energetic,2019,506.44,4.83
+TRK0300,Midnight Drive 300,Drake,Album 3,Electronic,90,215336,0.69,0.76,0.77,63.7,Melancholic,2013,653.69,3.59
+TRK0301,Afterglow 301,The Weeknd,Album 61,Pop,27,310282,0.68,0.95,0.98,192.0,Romantic,2017,448.25,5.17
+TRK0302,Lost Again 302,Coldplay,Album 33,R&B,14,226804,0.69,0.79,0.51,104.7,Chill,2012,678.2,3.78
+TRK0303,Midnight Drive 303,Bruno Mars,Album 56,R&B,57,357403,0.31,0.55,0.11,95.8,Melancholic,2022,947.45,5.96
+TRK0304,Better Days 304,Rihanna,Album 72,Rock,88,135148,0.74,0.56,0.6,199.9,Chill,2023,332.85,2.25
+TRK0305,Heartbeat 305,SZA,Album 49,Hip-Hop,92,161316,0.73,0.52,0.16,160.6,Melancholic,2022,11.7,2.69
+TRK0306,City Lights 306,Harry Styles,Album 54,Pop,9,352501,0.73,0.42,0.28,66.6,Chill,2021,119.43,5.88
+TRK0307,Summer Rain 307,Bruno Mars,Album 21,Pop,32,189307,0.26,0.59,0.36,68.7,Energetic,2013,525.88,3.16
+TRK0308,Heartbeat 308,Ed Sheeran,Album 20,R&B,15,194557,0.55,0.51,0.73,63.6,Chill,2019,327.11,3.24
+TRK0309,Summer Rain 309,Billie Eilish,Album 34,Pop,31,309906,0.52,0.65,0.22,143.9,Romantic,2011,892.99,5.17
+TRK0310,Golden Hour 310,Shawn Mendes,Album 69,Latin,53,165447,0.27,0.9,0.2,70.0,Chill,2016,596.11,2.76
+TRK0311,Neon Nights 311,The Weeknd,Album 42,Hip-Hop,28,243249,0.37,0.99,0.09,190.7,Melancholic,2018,494.39,4.05
+TRK0312,Stay With Me 312,Maroon 5,Album 28,Indie,6,188651,0.54,0.22,0.86,191.2,Happy,2021,758.16,3.14
+TRK0313,Golden Hour 313,Post Malone,Album 63,Indie,51,167504,0.78,0.47,0.69,136.4,Energetic,2011,245.73,2.79
+TRK0314,Summer Rain 314,Imagine Dragons,Album 69,R&B,5,351450,0.38,0.3,0.09,146.3,Happy,2023,778.77,5.86
+TRK0315,Falling Stars 315,Harry Styles,Album 73,Latin,22,167975,0.85,0.45,0.08,100.9,Melancholic,2017,3.01,2.8
+TRK0316,Neon Nights 316,Olivia Rodrigo,Album 24,Pop,0,142628,0.63,0.39,0.57,69.0,Energetic,2024,588.73,2.38
+TRK0317,Stay With Me 317,The Weeknd,Album 57,Hip-Hop,8,281745,0.79,0.3,0.31,163.2,Romantic,2018,888.03,4.7
+TRK0318,Stay With Me 318,Ed Sheeran,Album 48,Rock,44,328153,0.57,0.79,0.6,74.3,Melancholic,2019,748.49,5.47
+TRK0319,Blue Skies 319,Post Malone,Album 36,Hip-Hop,85,150599,0.59,0.57,0.45,72.0,Energetic,2021,810.97,2.51
+TRK0320,Dancing Alone 320,Shawn Mendes,Album 32,Rock,78,289883,0.68,0.92,0.91,103.6,Happy,2023,377.17,4.83
+TRK0321,Summer Rain 321,The Weeknd,Album 10,Rock,9,249790,0.92,0.18,0.32,61.7,Chill,2012,783.04,4.16
+TRK0322,Golden Hour 322,Post Malone,Album 22,Dance,3,319205,0.58,0.21,0.68,120.8,Chill,2018,523.33,5.32
+TRK0323,Neon Nights 323,Ed Sheeran,Album 44,Rock,34,150469,0.61,0.49,0.1,159.1,Melancholic,2010,587.65,2.51
+TRK0324,Better Days 324,Post Malone,Album 71,Latin,65,354216,0.67,0.22,0.94,172.2,Melancholic,2018,56.06,5.9
+TRK0325,Blue Skies 325,Sabrina Carpenter,Album 70,Dance,75,268587,0.78,0.37,0.96,144.6,Energetic,2023,191.55,4.48
+TRK0326,Falling Stars 326,Taylor Swift,Album 16,Latin,83,322117,0.26,0.98,0.74,178.6,Melancholic,2024,523.46,5.37
+TRK0327,Falling Stars 327,Post Malone,Album 55,Pop,34,206871,0.6,0.33,0.48,116.9,Chill,2014,55.96,3.45
+TRK0328,Midnight Drive 328,Maroon 5,Album 7,Latin,16,346412,0.58,0.32,0.25,178.8,Romantic,2016,704.4,5.77
+TRK0329,City Lights 329,Maroon 5,Album 55,Electronic,2,270327,0.92,0.63,0.81,130.9,Chill,2019,798.07,4.51
+TRK0330,Heartbeat 330,The Weeknd,Album 28,Latin,14,150464,0.58,0.57,0.73,91.2,Chill,2016,874.35,2.51
+TRK0331,Heartbeat 331,Ariana Grande,Album 36,Rock,6,341497,0.57,0.64,0.26,192.2,Chill,2013,96.77,5.69
+TRK0332,Afterglow 332,Ariana Grande,Album 58,Latin,86,310990,0.95,0.47,0.47,98.5,Energetic,2015,892.74,5.18
+TRK0333,Summer Rain 333,Adele,Album 34,Electronic,27,192048,0.55,0.84,0.48,63.7,Chill,2016,64.33,3.2
+TRK0334,Lost Again 334,Ed Sheeran,Album 65,Pop,83,250962,0.34,0.27,0.82,94.0,Chill,2018,450.41,4.18
+TRK0335,Wild Dreams 335,Maroon 5,Album 43,R&B,55,213134,0.37,0.51,0.69,111.3,Chill,2025,798.25,3.55
+TRK0336,Lost Again 336,Harry Styles,Album 80,Hip-Hop,54,250439,0.27,0.73,0.65,109.2,Happy,2019,66.89,4.17
+TRK0337,Blue Skies 337,Olivia Rodrigo,Album 52,Latin,45,351690,0.2,0.88,0.65,133.5,Melancholic,2016,17.42,5.86
+TRK0338,Summer Rain 338,Dua Lipa,Album 24,Rock,82,335742,0.54,0.46,0.3,183.6,Chill,2021,23.8,5.6
+TRK0339,Falling Stars 339,The Weeknd,Album 63,Hip-Hop,4,171729,0.8,0.63,0.4,100.9,Happy,2023,485.76,2.86
+TRK0340,Blue Skies 340,Rihanna,Album 33,Electronic,9,353233,0.77,0.21,0.09,132.9,Energetic,2017,771.04,5.89
+TRK0341,Neon Nights 341,Imagine Dragons,Album 43,R&B,42,225107,0.23,0.29,0.78,107.6,Melancholic,2018,121.14,3.75
+TRK0342,Summer Rain 342,Post Malone,Album 11,Pop,39,289161,0.64,0.21,0.45,175.0,Chill,2013,118.47,4.82
+TRK0343,Neon Nights 343,Rihanna,Album 10,Dance,55,303414,0.32,0.76,0.46,82.1,Melancholic,2024,540.16,5.06
+TRK0344,Ocean Eyes 344,The Weeknd,Album 46,Dance,74,235905,0.93,0.39,0.28,74.5,Romantic,2024,222.66,3.93
+TRK0345,Better Days 345,The Weeknd,Album 15,Indie,59,229598,0.33,0.76,0.24,130.4,Romantic,2012,693.73,3.83
+TRK0346,Falling Stars 346,The Weeknd,Album 80,Electronic,26,229537,0.69,0.21,0.6,154.1,Chill,2015,902.16,3.83
+TRK0347,Blue Skies 347,Dua Lipa,Album 69,R&B,33,327012,0.45,0.87,0.27,171.4,Happy,2014,727.76,5.45
+TRK0348,Blue Skies 348,Taylor Swift,Album 57,Electronic,75,212722,0.7,0.85,0.11,142.5,Chill,2025,833.33,3.55
+TRK0349,City Lights 349,Olivia Rodrigo,Album 59,Electronic,20,187181,0.52,0.22,0.76,168.3,Melancholic,2011,493.65,3.12
+TRK0350,City Lights 350,Sabrina Carpenter,Album 48,Hip-Hop,50,206784,0.79,0.17,0.4,115.0,Romantic,2013,790.72,3.45
+TRK0351,Ocean Eyes 351,Shawn Mendes,Album 5,Pop,54,166772,0.38,0.2,0.4,64.6,Romantic,2015,173.84,2.78
+TRK0352,Midnight Drive 352,Olivia Rodrigo,Album 32,Rock,75,213962,0.91,0.87,0.45,76.3,Melancholic,2019,65.02,3.57
+TRK0353,Summer Rain 353,Shawn Mendes,Album 40,R&B,72,147378,0.59,0.35,0.81,65.4,Chill,2014,623.19,2.46
+TRK0354,Wild Dreams 354,Ariana Grande,Album 74,Hip-Hop,46,141540,0.79,0.61,0.35,106.1,Chill,2019,49.45,2.36
+TRK0355,Blue Skies 355,Imagine Dragons,Album 18,Pop,31,293724,0.86,0.51,0.75,129.4,Melancholic,2022,847.87,4.9
+TRK0356,Blue Skies 356,Olivia Rodrigo,Album 40,Dance,37,138584,0.98,0.82,0.92,109.9,Energetic,2024,657.01,2.31
+TRK0357,City Lights 357,Ariana Grande,Album 28,Rock,41,256369,0.37,0.56,0.66,138.5,Chill,2011,904.6,4.27
+TRK0358,Better Days 358,Taylor Swift,Album 11,Electronic,22,307169,0.42,0.57,0.45,127.3,Chill,2012,298.26,5.12
+TRK0359,Golden Hour 359,Post Malone,Album 9,Electronic,63,293876,0.4,0.98,0.75,154.9,Melancholic,2011,461.9,4.9
+TRK0360,Dancing Alone 360,Olivia Rodrigo,Album 30,Indie,21,227057,0.41,0.28,0.48,153.4,Happy,2025,704.63,3.78
+TRK0361,Lost Again 361,Shawn Mendes,Album 7,Indie,65,166471,0.65,0.85,0.44,104.5,Happy,2021,230.72,2.77
+TRK0362,Better Days 362,Rihanna,Album 6,Rock,75,343365,0.97,0.19,0.54,108.5,Romantic,2019,514.8,5.72
+TRK0363,Falling Stars 363,Ed Sheeran,Album 29,Dance,97,320439,0.97,0.55,0.35,141.9,Happy,2023,626.53,5.34
+TRK0364,Better Days 364,Harry Styles,Album 17,Rock,12,266933,0.61,0.89,0.15,143.5,Happy,2019,929.87,4.45
+TRK0365,Golden Hour 365,Olivia Rodrigo,Album 45,Dance,76,140822,0.7,0.71,0.44,104.1,Melancholic,2014,707.49,2.35
+TRK0366,Ocean Eyes 366,Post Malone,Album 2,R&B,8,128442,0.87,0.73,0.17,106.2,Energetic,2018,112.31,2.14
+TRK0367,Ocean Eyes 367,Olivia Rodrigo,Album 25,Pop,34,195653,0.93,0.37,0.43,157.2,Romantic,2021,451.62,3.26
+TRK0368,Summer Rain 368,Olivia Rodrigo,Album 37,Dance,17,157805,0.36,0.5,0.57,150.6,Energetic,2010,559.37,2.63
+TRK0369,Midnight Drive 369,Drake,Album 78,Pop,16,326486,0.61,0.46,0.92,78.9,Happy,2020,139.38,5.44
+TRK0370,Dancing Alone 370,The Weeknd,Album 51,Dance,17,169396,0.85,0.59,0.08,121.7,Happy,2018,410.42,2.82
+TRK0371,Afterglow 371,Adele,Album 71,Pop,4,187836,0.44,0.54,0.63,185.0,Romantic,2011,269.88,3.13
+TRK0372,Neon Nights 372,Ariana Grande,Album 28,Hip-Hop,83,354177,0.54,0.42,0.48,65.1,Happy,2014,112.97,5.9
+TRK0373,Wild Dreams 373,Ed Sheeran,Album 36,Electronic,6,316383,0.97,0.41,0.07,179.7,Energetic,2017,486.49,5.27
+TRK0374,Afterglow 374,Ed Sheeran,Album 34,Latin,40,172489,0.97,0.36,0.28,82.8,Chill,2015,157.43,2.87
+TRK0375,Better Days 375,Post Malone,Album 71,R&B,70,212050,0.91,0.46,0.16,131.0,Chill,2014,561.05,3.53
+TRK0376,Golden Hour 376,Bruno Mars,Album 77,Pop,100,243781,0.82,0.28,0.25,119.4,Melancholic,2021,161.3,4.06
+TRK0377,Dancing Alone 377,Bruno Mars,Album 77,Hip-Hop,86,279425,0.41,0.88,0.31,61.4,Romantic,2016,687.44,4.66
+TRK0378,Dancing Alone 378,SZA,Album 61,Latin,13,344683,0.45,0.66,0.42,188.2,Romantic,2018,185.56,5.74
+TRK0379,Afterglow 379,Bruno Mars,Album 41,Indie,99,329071,0.63,0.26,0.54,123.7,Chill,2023,851.48,5.48
+TRK0380,Falling Stars 380,Sabrina Carpenter,Album 44,Pop,66,354527,0.64,0.73,0.05,193.6,Chill,2011,25.0,5.91
+TRK0381,Midnight Drive 381,Taylor Swift,Album 79,R&B,18,129754,0.59,0.86,0.2,100.1,Romantic,2016,495.95,2.16
+TRK0382,Blue Skies 382,Maroon 5,Album 23,Rock,45,176726,0.7,0.35,0.14,181.3,Happy,2011,304.17,2.95
+TRK0383,Blue Skies 383,Drake,Album 28,Hip-Hop,92,255120,0.52,0.28,0.56,189.1,Chill,2025,213.9,4.25
+TRK0384,Falling Stars 384,Dua Lipa,Album 72,Dance,39,131788,0.78,0.16,0.36,138.0,Romantic,2013,448.08,2.2
+TRK0385,Midnight Drive 385,Olivia Rodrigo,Album 31,Electronic,18,205282,0.46,0.19,0.56,88.4,Romantic,2023,799.93,3.42
+TRK0386,Golden Hour 386,SZA,Album 19,Hip-Hop,88,156864,0.46,0.79,0.26,155.9,Happy,2013,869.52,2.61
+TRK0387,Golden Hour 387,Taylor Swift,Album 45,Indie,96,343901,0.3,0.98,0.07,136.9,Romantic,2015,288.16,5.73
+TRK0388,Lost Again 388,Dua Lipa,Album 27,R&B,98,135198,0.35,0.19,0.93,192.2,Energetic,2020,146.62,2.25
+TRK0389,Better Days 389,The Weeknd,Album 72,Pop,96,155617,0.86,0.78,0.15,121.5,Chill,2024,684.16,2.59
+TRK0390,City Lights 390,Imagine Dragons,Album 73,R&B,88,166830,0.55,0.21,0.17,97.6,Romantic,2013,552.94,2.78
+TRK0391,Dancing Alone 391,Taylor Swift,Album 25,Hip-Hop,45,155662,0.38,0.65,0.19,79.4,Melancholic,2013,191.05,2.59
+TRK0392,City Lights 392,SZA,Album 43,Hip-Hop,19,256457,0.79,0.79,0.96,157.8,Energetic,2024,722.3,4.27
+TRK0393,Afterglow 393,Bruno Mars,Album 79,Latin,62,207443,0.63,0.45,0.62,196.4,Chill,2015,493.03,3.46
+TRK0394,Heartbeat 394,Shawn Mendes,Album 60,Indie,22,338988,0.22,0.16,0.62,64.0,Chill,2013,620.76,5.65
+TRK0395,Stay With Me 395,SZA,Album 18,Hip-Hop,47,182596,0.45,0.65,0.97,163.7,Energetic,2022,341.44,3.04
+TRK0396,Better Days 396,Sabrina Carpenter,Album 48,Dance,66,248933,0.34,0.98,0.13,189.8,Happy,2011,417.2,4.15
+TRK0397,Midnight Drive 397,Bruno Mars,Album 50,Electronic,95,278422,0.71,0.37,0.96,70.5,Energetic,2024,171.41,4.64
+TRK0398,City Lights 398,Taylor Swift,Album 53,Dance,29,270238,0.41,0.31,0.24,75.4,Happy,2024,718.71,4.5
+TRK0399,Summer Rain 399,Taylor Swift,Album 3,Indie,25,311132,0.25,0.25,0.63,156.9,Happy,2024,149.25,5.19
+TRK0400,Summer Rain 400,Sabrina Carpenter,Album 24,Rock,74,168448,0.24,0.62,0.44,150.7,Energetic,2015,739.41,2.81
+TRK0401,Blue Skies 401,The Weeknd,Album 69,Electronic,0,241789,0.65,0.65,0.41,69.6,Romantic,2011,758.13,4.03
+TRK0402,Dancing Alone 402,The Weeknd,Album 20,Electronic,57,312140,0.22,0.82,0.92,176.8,Melancholic,2017,709.3,5.2
+TRK0403,Summer Rain 403,Ariana Grande,Album 24,Indie,75,327124,0.86,0.78,0.19,133.3,Happy,2015,18.55,5.45
+TRK0404,Blue Skies 404,Maroon 5,Album 26,Hip-Hop,55,268269,0.32,0.9,0.98,187.0,Chill,2026,259.55,4.47
+TRK0405,Ocean Eyes 405,Adele,Album 15,Rock,38,276454,0.67,0.83,0.4,182.9,Energetic,2020,444.97,4.61
+TRK0406,Ocean Eyes 406,SZA,Album 13,Hip-Hop,83,327393,0.55,0.36,0.65,173.8,Energetic,2026,565.81,5.46
+TRK0407,Wild Dreams 407,Drake,Album 28,Rock,37,269969,0.55,0.62,0.95,132.2,Melancholic,2022,873.27,4.5
+TRK0408,City Lights 408,Dua Lipa,Album 70,Hip-Hop,71,347723,0.26,0.4,0.1,95.2,Romantic,2022,356.89,5.8
+TRK0409,Blue Skies 409,Billie Eilish,Album 1,Pop,46,150622,0.83,0.43,0.91,130.8,Energetic,2011,831.28,2.51
+TRK0410,Midnight Drive 410,Taylor Swift,Album 23,Latin,2,203496,0.9,0.93,0.58,74.1,Happy,2011,155.34,3.39
+TRK0411,City Lights 411,Harry Styles,Album 5,Pop,53,146923,0.21,0.72,0.71,152.2,Happy,2010,352.78,2.45
+TRK0412,Falling Stars 412,Dua Lipa,Album 45,Latin,4,141739,0.34,0.97,0.19,78.8,Happy,2020,49.76,2.36
+TRK0413,Summer Rain 413,Billie Eilish,Album 21,Pop,94,233266,0.91,0.5,0.55,131.6,Romantic,2013,705.39,3.89
+TRK0414,Golden Hour 414,Shawn Mendes,Album 64,Dance,60,174223,0.63,0.6,0.68,67.6,Chill,2026,143.21,2.9
+TRK0415,Midnight Drive 415,Justin Bieber,Album 47,Rock,37,217718,0.32,0.56,0.47,101.9,Chill,2012,244.24,3.63
+TRK0416,Stay With Me 416,Adele,Album 63,Electronic,49,225082,0.36,0.24,0.19,92.5,Romantic,2026,736.49,3.75
+TRK0417,Blue Skies 417,Bruno Mars,Album 51,Rock,62,269022,0.71,0.35,0.28,146.8,Melancholic,2021,508.03,4.48
+TRK0418,Golden Hour 418,Harry Styles,Album 36,R&B,26,346967,0.77,0.59,0.84,170.2,Energetic,2011,13.37,5.78
+TRK0419,Summer Rain 419,Imagine Dragons,Album 69,R&B,29,323853,0.67,0.21,0.08,68.0,Melancholic,2010,2.22,5.4
+TRK0420,Ocean Eyes 420,Sabrina Carpenter,Album 39,Electronic,42,210794,0.94,0.93,0.71,179.0,Romantic,2016,485.18,3.51
+TRK0421,Better Days 421,Maroon 5,Album 76,R&B,26,198140,0.59,0.25,0.98,180.5,Romantic,2015,289.78,3.3
+TRK0422,Stay With Me 422,Justin Bieber,Album 80,Electronic,76,304986,0.43,0.32,0.06,107.9,Melancholic,2015,171.38,5.08
+TRK0423,Dancing Alone 423,Drake,Album 48,Dance,10,149676,0.57,0.79,0.2,152.3,Happy,2018,582.95,2.49
+TRK0424,Heartbeat 424,Ed Sheeran,Album 54,R&B,83,249714,0.48,0.23,0.68,116.4,Romantic,2012,217.09,4.16
+TRK0425,Wild Dreams 425,Ariana Grande,Album 21,Rock,35,221524,0.38,0.91,0.11,81.6,Melancholic,2012,562.64,3.69
+TRK0426,City Lights 426,Rihanna,Album 66,Hip-Hop,56,163874,0.24,0.76,0.6,134.0,Melancholic,2021,360.36,2.73
+TRK0427,Lost Again 427,Bruno Mars,Album 54,Rock,15,267948,0.47,0.21,0.69,72.1,Energetic,2026,177.49,4.47
+TRK0428,Lost Again 428,Coldplay,Album 73,Hip-Hop,38,196976,0.75,0.73,0.6,183.0,Romantic,2014,131.29,3.28
+TRK0429,Midnight Drive 429,Drake,Album 22,Hip-Hop,76,164543,0.21,0.68,0.39,189.4,Melancholic,2025,225.09,2.74
+TRK0430,Stay With Me 430,Justin Bieber,Album 64,Latin,27,276766,0.54,0.79,0.7,175.0,Melancholic,2015,28.44,4.61
+TRK0431,Golden Hour 431,Bruno Mars,Album 38,Pop,13,161807,0.7,0.85,0.6,138.8,Melancholic,2015,292.79,2.7
+TRK0432,Dancing Alone 432,Post Malone,Album 15,R&B,52,281485,0.68,0.75,0.24,138.1,Melancholic,2011,856.87,4.69
+TRK0433,Lost Again 433,Imagine Dragons,Album 14,Dance,16,158902,0.81,0.64,0.57,197.8,Chill,2017,789.81,2.65
+TRK0434,Golden Hour 434,Sabrina Carpenter,Album 45,Latin,31,224342,0.83,0.42,0.87,94.7,Romantic,2018,353.47,3.74
+TRK0435,Wild Dreams 435,Drake,Album 26,Hip-Hop,45,313919,0.76,0.74,0.67,70.6,Energetic,2021,547.08,5.23
+TRK0436,Golden Hour 436,Rihanna,Album 9,Hip-Hop,56,174875,0.28,0.95,0.49,138.7,Melancholic,2012,539.04,2.91
+TRK0437,Heartbeat 437,Dua Lipa,Album 35,Rock,64,304231,0.57,0.64,0.35,106.0,Melancholic,2013,787.32,5.07
+TRK0438,Better Days 438,Ed Sheeran,Album 53,Electronic,68,293258,0.67,0.71,0.13,105.1,Melancholic,2017,224.55,4.89
+TRK0439,Golden Hour 439,Adele,Album 26,Latin,85,336638,0.39,0.52,0.28,61.0,Energetic,2011,281.64,5.61
+TRK0440,Afterglow 440,Bruno Mars,Album 77,Hip-Hop,6,160529,0.23,0.79,0.06,143.5,Energetic,2012,286.77,2.68
+TRK0441,Blue Skies 441,Post Malone,Album 63,Hip-Hop,36,291628,0.37,0.99,0.97,97.0,Happy,2020,38.92,4.86
+TRK0442,Summer Rain 442,Drake,Album 42,Rock,0,344801,0.55,0.28,0.26,86.3,Romantic,2026,299.02,5.75
+TRK0443,Golden Hour 443,Rihanna,Album 75,Dance,0,303125,0.52,0.32,0.81,65.7,Energetic,2019,834.03,5.05
+TRK0444,Ocean Eyes 444,Adele,Album 35,Pop,21,165097,0.34,0.6,0.21,111.0,Energetic,2012,866.4,2.75
+TRK0445,Ocean Eyes 445,Ed Sheeran,Album 12,R&B,60,317319,0.84,0.55,0.31,183.1,Romantic,2026,104.24,5.29
+TRK0446,Neon Nights 446,Ed Sheeran,Album 3,Pop,90,145755,0.92,0.63,0.44,107.1,Melancholic,2018,435.21,2.43
+TRK0447,Summer Rain 447,Shawn Mendes,Album 76,Hip-Hop,78,261323,0.36,0.19,0.35,155.1,Happy,2022,362.34,4.36
+TRK0448,Blue Skies 448,Ed Sheeran,Album 77,Latin,65,239435,0.93,0.49,0.79,165.9,Energetic,2013,464.94,3.99
+TRK0449,Ocean Eyes 449,Rihanna,Album 60,Pop,78,247459,0.21,0.64,0.94,105.9,Romantic,2019,527.03,4.12
+TRK0450,Summer Rain 450,Imagine Dragons,Album 9,Rock,17,244692,0.92,0.64,0.86,175.0,Melancholic,2011,19.34,4.08
+TRK0451,Blue Skies 451,Taylor Swift,Album 24,Latin,84,127554,0.94,0.7,0.19,156.9,Romantic,2020,800.15,2.13
+TRK0452,Better Days 452,Coldplay,Album 4,Electronic,89,241966,0.21,0.75,0.77,138.3,Romantic,2013,924.98,4.03
+TRK0453,Ocean Eyes 453,Sabrina Carpenter,Album 5,Pop,9,344819,0.8,0.69,0.19,60.1,Melancholic,2025,620.77,5.75
+TRK0454,Midnight Drive 454,Drake,Album 20,R&B,47,224800,0.96,0.81,0.9,64.9,Melancholic,2010,627.46,3.75
+TRK0455,Heartbeat 455,Harry Styles,Album 46,Latin,83,186459,0.91,0.67,0.53,198.7,Romantic,2021,501.63,3.11
+TRK0456,Heartbeat 456,Sabrina Carpenter,Album 6,R&B,48,358756,0.96,0.6,0.36,169.5,Chill,2012,317.63,5.98
+TRK0457,City Lights 457,Drake,Album 79,Electronic,84,143758,0.63,0.66,0.2,191.3,Energetic,2021,141.61,2.4
+TRK0458,Neon Nights 458,Sabrina Carpenter,Album 37,Electronic,94,236707,0.26,0.24,0.06,186.3,Romantic,2018,554.9,3.95
+TRK0459,Lost Again 459,Shawn Mendes,Album 22,Indie,47,243023,0.86,0.38,0.28,62.9,Happy,2026,42.79,4.05
+TRK0460,Golden Hour 460,Drake,Album 42,Hip-Hop,6,234707,0.68,0.59,0.9,170.9,Romantic,2021,783.29,3.91
+TRK0461,Stay With Me 461,Dua Lipa,Album 64,Dance,34,341215,0.68,0.88,0.79,123.2,Energetic,2016,399.92,5.69
+TRK0462,City Lights 462,Drake,Album 26,Latin,21,221224,0.53,0.72,0.95,170.5,Melancholic,2011,394.08,3.69
+TRK0463,Dancing Alone 463,Olivia Rodrigo,Album 4,Hip-Hop,47,353593,0.65,0.23,0.14,60.9,Chill,2020,310.88,5.89
+TRK0464,Wild Dreams 464,Ariana Grande,Album 5,Dance,59,136038,0.32,0.65,0.6,100.3,Melancholic,2017,920.89,2.27
+TRK0465,Midnight Drive 465,Rihanna,Album 69,Dance,46,296145,0.78,0.34,0.29,165.2,Energetic,2010,166.25,4.94
+TRK0466,Blue Skies 466,Justin Bieber,Album 9,Indie,19,262310,0.26,0.77,0.55,171.0,Energetic,2019,143.83,4.37
+TRK0467,City Lights 467,Sabrina Carpenter,Album 51,Rock,30,177731,0.77,0.85,0.35,146.8,Romantic,2013,157.34,2.96
+TRK0468,Heartbeat 468,Coldplay,Album 31,R&B,68,174712,0.86,0.65,0.31,102.2,Energetic,2013,625.64,2.91
+TRK0469,City Lights 469,Rihanna,Album 63,Dance,2,292723,0.57,0.65,0.58,103.5,Melancholic,2010,942.3,4.88
+TRK0470,Better Days 470,The Weeknd,Album 5,Hip-Hop,21,273026,0.6,0.43,0.22,195.3,Happy,2016,223.78,4.55
+TRK0471,Dancing Alone 471,Imagine Dragons,Album 72,Dance,90,266681,0.44,0.52,0.49,121.5,Romantic,2013,860.35,4.44
+TRK0472,Lost Again 472,Drake,Album 56,Latin,10,132200,0.96,0.88,0.66,122.6,Melancholic,2011,264.76,2.2
+TRK0473,Wild Dreams 473,Adele,Album 36,Indie,41,263492,0.77,0.76,0.17,137.3,Chill,2017,615.54,4.39
+TRK0474,Ocean Eyes 474,Adele,Album 17,Rock,20,355533,0.49,0.59,0.92,117.3,Chill,2013,38.57,5.93
+TRK0475,Neon Nights 475,Ed Sheeran,Album 79,Electronic,10,124157,0.34,0.46,0.52,137.4,Energetic,2012,470.92,2.07
+TRK0476,Dancing Alone 476,Ariana Grande,Album 25,Pop,42,232561,0.37,0.19,0.81,120.5,Romantic,2017,621.88,3.88
+TRK0477,Lost Again 477,Taylor Swift,Album 40,Latin,52,238651,0.56,0.27,0.66,175.7,Melancholic,2011,509.55,3.98
+TRK0478,Midnight Drive 478,Justin Bieber,Album 32,Rock,17,335222,0.94,0.31,0.71,187.3,Romantic,2026,226.02,5.59
+TRK0479,Neon Nights 479,Billie Eilish,Album 19,Pop,7,187883,0.77,0.46,0.72,190.5,Romantic,2018,787.09,3.13
+TRK0480,Golden Hour 480,Justin Bieber,Album 34,Dance,13,234135,0.37,0.94,0.86,139.0,Energetic,2026,921.63,3.9
+TRK0481,Summer Rain 481,Justin Bieber,Album 13,Indie,65,292126,0.87,0.57,0.62,121.9,Romantic,2024,436.29,4.87
+TRK0482,Lost Again 482,SZA,Album 1,Electronic,86,134479,0.49,0.35,0.31,158.7,Chill,2026,604.16,2.24
+TRK0483,Falling Stars 483,Bruno Mars,Album 24,Pop,18,312262,0.86,0.24,0.14,177.4,Energetic,2019,750.91,5.2
+TRK0484,Dancing Alone 484,Sabrina Carpenter,Album 9,Dance,32,317332,0.39,0.43,0.61,138.8,Happy,2017,229.49,5.29
+TRK0485,Wild Dreams 485,Justin Bieber,Album 34,Indie,34,292715,0.68,0.84,0.11,158.0,Happy,2022,821.24,4.88
+TRK0486,Falling Stars 486,Post Malone,Album 70,Dance,36,275564,0.92,0.47,0.27,165.0,Melancholic,2011,266.26,4.59
+TRK0487,Afterglow 487,Sabrina Carpenter,Album 14,Dance,24,299427,0.4,0.8,0.11,154.7,Melancholic,2024,737.06,4.99
+TRK0488,Ocean Eyes 488,Coldplay,Album 1,Hip-Hop,5,307622,0.74,0.82,0.56,164.5,Energetic,2015,106.58,5.13
+TRK0489,Dancing Alone 489,Ariana Grande,Album 9,Hip-Hop,53,336815,0.97,0.24,0.2,89.2,Happy,2010,274.04,5.61
+TRK0490,Neon Nights 490,Harry Styles,Album 41,Latin,36,222761,0.32,0.66,0.62,129.8,Happy,2014,506.99,3.71
+TRK0491,Better Days 491,Coldplay,Album 22,Electronic,34,229453,0.27,0.96,0.79,142.4,Happy,2014,498.72,3.82
+TRK0492,Better Days 492,Bruno Mars,Album 40,R&B,26,273105,0.73,0.49,0.81,60.3,Romantic,2010,807.92,4.55
+TRK0493,Dancing Alone 493,Dua Lipa,Album 3,Rock,93,166341,0.46,0.19,0.34,179.8,Chill,2021,946.32,2.77
+TRK0494,Neon Nights 494,Drake,Album 27,Indie,61,325495,0.26,0.93,0.56,145.4,Chill,2011,101.94,5.42
+TRK0495,Summer Rain 495,Bruno Mars,Album 33,Dance,42,304923,0.57,0.89,0.57,78.1,Melancholic,2024,257.89,5.08
+TRK0496,Wild Dreams 496,Sabrina Carpenter,Album 35,Pop,20,271456,0.79,0.59,0.49,174.3,Melancholic,2017,339.78,4.52
+TRK0497,Golden Hour 497,Bruno Mars,Album 45,Electronic,80,192396,0.42,0.61,0.66,160.4,Romantic,2022,455.02,3.21
+TRK0498,Afterglow 498,Billie Eilish,Album 63,Latin,89,203442,0.46,0.33,0.25,166.2,Chill,2015,469.26,3.39
+TRK0499,Better Days 499,Shawn Mendes,Album 38,Rock,3,224394,0.86,0.84,0.96,114.9,Energetic,2012,813.4,3.74
+TRK0500,Wild Dreams 500,Bruno Mars,Album 68,Rock,93,279007,0.61,0.57,0.14,179.6,Chill,2013,732.05,4.65
